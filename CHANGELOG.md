@@ -2,6 +2,10 @@
 
 Alle relevante wijzigingen aan het leenlaptop-schoonmaakscript worden in dit bestand vastgelegd.
 
+## [Unreleased]
+
+- De technische privacybeschrijving heet nu `PRIVACY.md` in plaats van `AVG-COMPLIANCE.md`; de oude naam wekte de indruk van een certificering. Het release-archief bevat het nieuwe bestand.
+
 ## [1.7.4] - 2026-10-11
 
 - Browserprocessen worden opnieuw geinventariseerd tijdens afsluiten. Verdwenen kindprocessen breken de opschoning niet meer onnodig af.

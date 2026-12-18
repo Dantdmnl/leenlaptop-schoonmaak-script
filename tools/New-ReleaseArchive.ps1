@@ -5,7 +5,7 @@ $ErrorActionPreference = 'Stop'
 if (-not $OutputPath) { $OutputPath = Join-Path $PSScriptRoot '..\dist' }
 $root = Split-Path $PSScriptRoot
 $files = @('LeenlaptopSchoonmaak.ps1', 'LeenlaptopSchoonmaak.psm1', 'WlanProfiles.cs',
-    'Install-LeenlaptopSchoonmaak.bat', 'config.example.json', 'README.md', 'SERVICEDESK.md', 'AVG-COMPLIANCE.md', 'CHANGELOG.md', 'VALIDATION.md')
+    'Install-LeenlaptopSchoonmaak.bat', 'config.example.json', 'README.md', 'SERVICEDESK.md', 'PRIVACY.md', 'CHANGELOG.md', 'VALIDATION.md')
 $paths = @($files | ForEach-Object {
     $path = Join-Path $root $_
     if (-not (Test-Path -LiteralPath $path -PathType Leaf)) { throw "Releasebestand ontbreekt: $_" }
